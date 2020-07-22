@@ -21,5 +21,4 @@
 
 ### Bug fixed
    - Cross Reference: New/Related 각각 동작하도록 변경 및 정상동작하도록 변경
-   - Filmbox의 로딩바가 완료된 후 워크리스트의 PF 컬럼에 prefetching marker가 표시됨
    - 좌측 하단 메타태그 정보 표시되도록 변경
