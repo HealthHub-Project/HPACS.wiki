@@ -20,5 +20,5 @@
    - 필터창에서 apply filter 클릭 후 필터 창이 자동으로 닫히도록 변경
 
 ### Bug fixed
-   - Cross Reference: New/Related 각각 동작하도록 변경 및 정상동작하도록 변경
+   - Cross Reference: 정상동작 및 New/Related 각각 동작하도록 변경
    - 좌측 하단 메타태그 정보 표시되도록 변경
