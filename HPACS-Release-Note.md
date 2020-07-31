@@ -22,3 +22,24 @@
 ### Bug fixed
    - Cross Reference: 정상동작 및 New/Related 각각 동작하도록 변경
    - 좌측 하단 메타태그 정보 표시되도록 변경
+
+***
+## Release Date: 2020.07.31
+### New Feature 
+   - Radiology Tab에 Verify/Unverify 기능 추가
+   - Date Filter에서 달력에 Today 버튼 추가
+
+### Changes
+   - Technician Tab에서 두 개의 검사를 Merge할 때, 기준이 되는 검사의 상태가 Matched인 경우 해당 Match가 그대로 유지되도록 변경
+   - Related Exam List의 상위 목록에 있는 케이스가 초록색 박스에 이미지 열리도록 변경
+   - 판독문의 크기가 입력된 판독문의 길이만큼 자동조정 되도록 변경 & Finding, Conclusion, Recommendation에 대해서 각각 스크롤이 아닌 전체 스크롤로 변경
+   - Prefetch off 색 변경 (주황색 -> 회색)
+   - 워크리스트의 VerifyTo 컬럼 내용 변경 (이름 -> 이름(email))
+   - 필름박스의 Stack/Tile 버튼 위치 이동
+
+### Bug fixed
+   - Swap 기능 수정: 필름박스의 상단 제목바 부분을 드래그&드롭하여 시리즈 및 이미지를 이동할 수 있으며 그 값은 저장됨
+   - Stack View에서 WWL이 시리즈 단위로 적용되도록 수정
+   - 워크리스트의 Header 순서 변경 저장되도록 수정
+   - 판독문 인쇄 시 Image Report도 같이 출력되도록 수정
+   - 단축키 관련 기능 수정 (Shortcut, Macro 등 기능 수정)
