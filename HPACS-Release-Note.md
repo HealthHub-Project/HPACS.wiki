@@ -24,10 +24,15 @@
    - 좌측 하단 메타태그 정보 표시되도록 변경
 
 ***
-## Release Date: 2020.07.31
+## Release Date: 2020.08.14
 ### New Feature 
    - Radiology Tab에 Verify/Unverify 기능 추가
    - Date Filter에서 달력에 Today 버튼 추가
+   - Related exam list 우측 상단에 필름박스 이미지 자동변경 여부 버튼 추가
+   - 사용자 필터에 My Unread 디폴트 필터 생성 (다만, 일반 필터와 같이 삭제가 가능함)
+   - 사용자 필터 삭제 시 안내 메시지 추가
+   - 필름박스에서 Line, Arrow, Ruler 그릴 때 수평/수직 기능 적용 추가 (Shift 키와 마우스 드래그 이용하여 사용 가능)
+ 
 
 ### Changes
    - Technician Tab에서 두 개의 검사를 Merge할 때, 기준이 되는 검사의 상태가 Matched인 경우 해당 Match가 그대로 유지되도록 변경
@@ -43,3 +48,4 @@
    - 워크리스트의 Header 순서 변경 저장되도록 수정
    - 판독문 인쇄 시 Image Report도 같이 출력되도록 수정
    - 단축키 관련 기능 수정 (Shortcut, Macro 등 기능 수정)
+   - HPACS -> CV3 판독문 업데이트 적용 완료
