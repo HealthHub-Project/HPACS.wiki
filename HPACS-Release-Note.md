@@ -12,7 +12,7 @@
    - 필름박스에서 Stack view일 때, 마우스 왼쪽 드래그로 image up/down 기능 추가 
    - 필름박스에 Home / End 기능 추가
    - 날짜컬럼 필터에 In Relative Range 기능 추가
-
+![](https://github.com/HealthHub-Project/HPACS/blob/master/aaa/%EC%B9%98%EC%95%84.jpg)
 ### Changes
    - Technician tab에서 match시, study에 accession no.가 공백일 경우 order의 accession no.로 업데이트하도록 변경
    - Setting > Hanging Protocols의 MG의 경우 레이아웃 설정이 가능하도록 변경
