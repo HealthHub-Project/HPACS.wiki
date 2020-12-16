@@ -2,7 +2,7 @@
 ### New Feature 
    - Prefetch on/off 기능 추가 
    - Date Filter: Week, 1month 필터 추가
-
+![](https://github.com/HealthHub-Project/HPACS/blob/master/aaa/14439_qa_%ED%8C%90%EB%8F%85%EB%AC%B8%EC%9E%98%EB%A6%BC.png)
 ### Changes
    - Filmbox > WWL 설정기능 추가
    - Filmbox 메뉴, Worklist 메뉴의 Tooltip 바로 보이도록 변경
